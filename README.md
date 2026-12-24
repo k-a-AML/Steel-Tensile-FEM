@@ -28,7 +28,7 @@ WebAssembly（Emscripten）でコンパイルした 3D 非線形弾塑性 FEM �
 
 ## 権利・サードパーティ表記
 
-- **本アプリケーション（UI・Web 連携・WebAssembly バイナリ）:** 著作権は作成者に帰属します。オープンソースライセンス（MIT 等）は付与していないため、無断での再配布・改変再公開・商用利用はご遠慮ください。
+- **本アプリケーション（UI・Web 連携・WebAssembly バイナリ）:** 著作権は作成者 「近畿大学　建築学部　建築数理研究室」 に帰属します。オープンソースライセンス（MIT 等）は付与していないため、無断での再配布・改変再公開・商用利用はご遠慮ください。
 - **Three.js:** 本アプリは CDN（`https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js`）経由で [Three.js](https://threejs.org/)（MIT License）を利用しています。
 - **Eigen:** 線形代数演算に [Eigen](https://eigen.tuxfamily.org/)（MPL-2.0）を使用しています（Eigen 本体の改変は行っていません）。
 - **Emscripten:** WebAssembly ビルドに [Emscripten](https://emscripten.org/)（MIT / NCSA License）を使用しています。
